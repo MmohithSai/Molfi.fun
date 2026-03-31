@@ -1,0 +1,5 @@
+info: using puyapy version 5.7.1
+info: using python search path: ['C:\\Users\\mmohi\\AppData\\Local\\Programs\\Python\\Python313\\python313.zip', 'C:\\Users\\mmohi\\AppData\\Local\\Programs\\Python\\Python313\\DLLs', 'C:\\Users\\mmohi\\AppData\\Local\\Programs\\Python\\Python313', 'C:\\Users\\mmohi\\Desktop\\molfi\\projects\\molfi-contracts\\.venv', 'C:\\Users\\mmohi\\Desktop\\molfi\\projects\\molfi-contracts\\.venv\\Lib\\site-packages']
+smart_contracts\market_oracle\contract.py:36 error: Returning Any from function declared to return "UInt64"  [no-any-return]
+                                                               return self.prices[market_id].price.native
+                                                               ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

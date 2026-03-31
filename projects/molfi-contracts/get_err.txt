@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import sys; from smart_contracts.market_oracle.deploy_config import deploy; deploy()
+                                                                                ~~~~~~^^
+  File "C:\Users\mmohi\Desktop\molfi\projects\molfi-contracts\smart_contracts\market_oracle\deploy_config.py", line 30, in deploy
+    app_client, result = factory.deploy(
+                         ~~~~~~~~~~~~~~^
+        on_update=algokit_utils.OnUpdate.UpdateApp,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        on_schema_break=algokit_utils.OnSchemaBreak.ReplaceApp,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        create_params=CreateArgs(operator=deployer.address),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\mmohi\Desktop\molfi\projects\molfi-contracts\smart_contracts\artifacts\market_oracle\market_oracle_client.py", line 726, in deploy
+    create_params=create_params.to_algokit_utils_params() if create_params else None,
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'CreateArgs' object has no attribute 'to_algokit_utils_params'
